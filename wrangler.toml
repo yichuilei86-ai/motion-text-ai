@@ -1,0 +1,12 @@
+name = "motion-text-ai"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Workers AI バインディング（これだけでAIが使える。APIキー/シークレットは不要）
+[ai]
+binding = "AI"
+
+# R2 保存を使う場合だけ有効化（先に `npx wrangler r2 bucket create motion-text-assets` でバケット作成）
+# [[r2_buckets]]
+# binding = "BUCKET"
+# bucket_name = "motion-text-assets"
